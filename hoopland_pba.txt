@@ -1,0 +1,712 @@
+{
+  "game": "Hoopland",
+  "note": "Core players only, PBA Season 50 Governors' Cup as of December 2026. Positions are best-effort, blank means unknown. Imports change often, verify at pba.ph. Logos are original designs, not official.",
+  "venues": {
+    "smart": {
+      "name": "Smart Araneta Coliseum",
+      "location": "Quezon City",
+      "wood_color": "#D6A05B",
+      "seat_color": "#1D4E9E",
+      "paint_style": "solid"
+    },
+    "ynA": {
+      "name": "Ynares Center Antipolo",
+      "location": "Antipolo, Rizal",
+      "wood_color": "#E2B176",
+      "seat_color": "#B91C1C",
+      "paint_style": "ring"
+    },
+    "moa": {
+      "name": "SM Mall of Asia Arena",
+      "location": "Pasay",
+      "wood_color": "#CF9650",
+      "seat_color": "#0E7490",
+      "paint_style": "split"
+    },
+    "ynM": {
+      "name": "Ynares Center Montalban",
+      "location": "Rodriguez, Rizal",
+      "wood_color": "#D9AA68",
+      "seat_color": "#4D7C0F",
+      "paint_style": "solid"
+    },
+    "ynP": {
+      "name": "Ynares Sports Arena",
+      "location": "Pasig",
+      "wood_color": "#E0AE6B",
+      "seat_color": "#6D28D9",
+      "paint_style": "ring"
+    },
+    "nas": {
+      "name": "Ninoy Aquino Stadium",
+      "location": "Malate, Manila",
+      "wood_color": "#C99352",
+      "seat_color": "#9A3412",
+      "paint_style": "split"
+    },
+    "par": {
+      "name": "Philippine Arena",
+      "location": "Bocaue, Bulacan",
+      "wood_color": "#DDA765",
+      "seat_color": "#1E3A8A",
+      "paint_style": "ring"
+    },
+    "das": {
+      "name": "Dasmariñas Arena",
+      "location": "Dasmariñas, Cavite",
+      "wood_color": "#D2A05F",
+      "seat_color": "#0F766E",
+      "paint_style": "solid"
+    },
+    "bat": {
+      "name": "Batangas City Sports Center",
+      "location": "Batangas City",
+      "wood_color": "#E3B57A",
+      "seat_color": "#BE123C",
+      "paint_style": "split"
+    },
+    "cal": {
+      "name": "Caloocan Sports Complex",
+      "location": "Caloocan",
+      "wood_color": "#CB9856",
+      "seat_color": "#374151",
+      "paint_style": "ring"
+    },
+    "luc": {
+      "name": "Quezon Convention Center",
+      "location": "Lucena, Quezon",
+      "wood_color": "#DBAA6A",
+      "seat_color": "#A16207",
+      "paint_style": "solid"
+    },
+    "tap": {
+      "name": "Tap Seac Multisport Pavilion",
+      "location": "Macau",
+      "wood_color": "#E0B97F",
+      "seat_color": "#047857",
+      "paint_style": "ring"
+    }
+  },
+  "teams": [
+    {
+      "code": "GIN",
+      "type": "current",
+      "name": "Barangay Ginebra San Miguel",
+      "nickname": "Gin Kings",
+      "primary_color": "#C8102E",
+      "secondary_color": "#FFFFFF",
+      "logo_symbol": "crown",
+      "home_venue": "smart",
+      "coach": "Tim Cone",
+      "import": {
+        "current": "Jordan Murphy",
+        "previous": [
+          "Riley Grigsby",
+          "Justin Brownlee"
+        ]
+      },
+      "players": [
+        {
+          "name": "Scottie Thompson",
+          "position": "G"
+        },
+        {
+          "name": "RJ Abarrientos",
+          "position": "G"
+        },
+        {
+          "name": "Stephen Holt",
+          "position": "G"
+        },
+        {
+          "name": "Jamie Malonzo",
+          "position": "F"
+        },
+        {
+          "name": "Japeth Aguilar",
+          "position": "F"
+        },
+        {
+          "name": "Christian Standhardinger",
+          "position": "F"
+        },
+        {
+          "name": "Troy Rosario",
+          "position": "F"
+        },
+        {
+          "name": "Jeremiah Gray",
+          "position": "G/F"
+        },
+        {
+          "name": "Kemark Cariño",
+          "position": "F/C"
+        },
+        {
+          "name": "Sonny Estil",
+          "position": "F"
+        }
+      ],
+      "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 120\"><path d=\"M10 8H90V62C90 92 65 108 50 114C35 108 10 92 10 62Z\" fill=\"#C8102E\" stroke=\"#FFFFFF\" stroke-width=\"4\"/><path d=\"M17 15H83V61C83 86 63 99 50 105C37 99 17 86 17 61Z\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.5\" opacity=\".6\"/><path d=\"M24 62L28 34L42 48L50 30L58 48L72 34L76 62Z\" fill=\"#FFFFFF\"/><rect x=\"24\" y=\"82\" width=\"52\" height=\"18\" rx=\"3\" fill=\"#FFFFFF\"/><text x=\"50\" y=\"95.5\" text-anchor=\"middle\" font-family=\"Barlow Condensed,Arial Narrow,sans-serif\" font-weight=\"700\" font-size=\"14\" fill=\"#C8102E\">GIN</text></svg>"
+    },
+    {
+      "code": "SMB",
+      "type": "current",
+      "name": "San Miguel Beermen",
+      "nickname": "Beermen",
+      "primary_color": "#0B3D91",
+      "secondary_color": "#FFFFFF",
+      "logo_symbol": "mug",
+      "home_venue": "ynA",
+      "coach": "Leo Austria",
+      "import": {
+        "current": "George King",
+        "previous": []
+      },
+      "players": [
+        {
+          "name": "June Mar Fajardo",
+          "position": "C"
+        },
+        {
+          "name": "CJ Perez",
+          "position": "G"
+        },
+        {
+          "name": "Don Trollano",
+          "position": "F"
+        },
+        {
+          "name": "Chris Ross",
+          "position": "G"
+        },
+        {
+          "name": "Marcio Lassiter",
+          "position": "G"
+        },
+        {
+          "name": "Jericho Cruz",
+          "position": "G"
+        },
+        {
+          "name": "Moala Tautuaa",
+          "position": "F"
+        },
+        {
+          "name": "Rodney Brondial",
+          "position": "C"
+        },
+        {
+          "name": "Jerrick Ahanmisi",
+          "position": "G"
+        },
+        {
+          "name": "JM Calma",
+          "position": "C"
+        }
+      ],
+      "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 120\"><path d=\"M10 8H90V62C90 92 65 108 50 114C35 108 10 92 10 62Z\" fill=\"#0B3D91\" stroke=\"#FFFFFF\" stroke-width=\"4\"/><path d=\"M17 15H83V61C83 86 63 99 50 105C37 99 17 86 17 61Z\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.5\" opacity=\".6\"/><path d=\"M32 34H60V66H32Z\" fill=\"#FFFFFF\"/><path d=\"M60 40H68Q75 40 75 48Q75 56 68 56H60\" stroke=\"#FFFFFF\" stroke-width=\"5\" fill=\"none\"/><path d=\"M32 34Q35 24 42 29Q47 21 53 29Q58 25 60 34Z\" fill=\"#FFFFFF\"/><rect x=\"24\" y=\"82\" width=\"52\" height=\"18\" rx=\"3\" fill=\"#FFFFFF\"/><text x=\"50\" y=\"95.5\" text-anchor=\"middle\" font-family=\"Barlow Condensed,Arial Narrow,sans-serif\" font-weight=\"700\" font-size=\"14\" fill=\"#0B3D91\">SMB</text></svg>"
+    },
+    {
+      "code": "TNT",
+      "type": "current",
+      "name": "TNT Tropang 5G",
+      "nickname": "Tropang 5G",
+      "primary_color": "#0A2A6E",
+      "secondary_color": "#FFD100",
+      "logo_symbol": "signal",
+      "home_venue": "moa",
+      "coach": "Chot Reyes",
+      "import": {
+        "current": "Rondae Hollis-Jefferson",
+        "previous": [
+          "Nicholas Hornsby",
+          "Darius Days"
+        ]
+      },
+      "players": [
+        {
+          "name": "Rey Nambatac",
+          "position": "G"
+        },
+        {
+          "name": "Calvin Oftana",
+          "position": "F"
+        },
+        {
+          "name": "Roger Pogoy",
+          "position": "G/F"
+        },
+        {
+          "name": "Jayson Castro",
+          "position": "G"
+        },
+        {
+          "name": "Jordan Heading",
+          "position": "G"
+        },
+        {
+          "name": "Poy Erram",
+          "position": "C"
+        },
+        {
+          "name": "Kelly Williams",
+          "position": "F/C"
+        },
+        {
+          "name": "Justin Chua",
+          "position": "C"
+        },
+        {
+          "name": "Simon Enciso",
+          "position": "G"
+        },
+        {
+          "name": "Brandon Ganuelas-Rosser",
+          "position": "F"
+        },
+        {
+          "name": "Avan Nava",
+          "position": "F"
+        }
+      ],
+      "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 120\"><path d=\"M10 8H90V62C90 92 65 108 50 114C35 108 10 92 10 62Z\" fill=\"#0A2A6E\" stroke=\"#FFD100\" stroke-width=\"4\"/><path d=\"M17 15H83V61C83 86 63 99 50 105C37 99 17 86 17 61Z\" fill=\"none\" stroke=\"#FFD100\" stroke-width=\"1.5\" opacity=\".6\"/><path d=\"M28 56Q50 30 72 56M37 63Q50 48 63 63\" stroke=\"#FFD100\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"70\" r=\"4.5\" fill=\"#FFD100\"/><rect x=\"24\" y=\"82\" width=\"52\" height=\"18\" rx=\"3\" fill=\"#FFD100\"/><text x=\"50\" y=\"95.5\" text-anchor=\"middle\" font-family=\"Barlow Condensed,Arial Narrow,sans-serif\" font-weight=\"700\" font-size=\"14\" fill=\"#0A2A6E\">TNT</text></svg>"
+    },
+    {
+      "code": "MAG",
+      "type": "current",
+      "name": "Magnolia Hotshots",
+      "nickname": "Hotshots",
+      "primary_color": "#B31B1B",
+      "secondary_color": "#FFD100",
+      "logo_symbol": "flame",
+      "home_venue": "ynM",
+      "coach": "Chito Victolero",
+      "import": {
+        "current": "KJ Buffen",
+        "previous": []
+      },
+      "players": [
+        {
+          "name": "Paul Lee",
+          "position": "G"
+        },
+        {
+          "name": "Jio Jalalon",
+          "position": "G"
+        },
+        {
+          "name": "Mark Barroca",
+          "position": "G"
+        },
+        {
+          "name": "Ian Sangalang",
+          "position": "F/C"
+        },
+        {
+          "name": "Zav Lucero",
+          "position": "F"
+        },
+        {
+          "name": "Rome dela Rosa",
+          "position": "F"
+        },
+        {
+          "name": "Jackson Corpuz",
+          "position": "F"
+        },
+        {
+          "name": "Jerom Lastimosa",
+          "position": "G"
+        }
+      ],
+      "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 120\"><path d=\"M10 8H90V62C90 92 65 108 50 114C35 108 10 92 10 62Z\" fill=\"#B31B1B\" stroke=\"#FFD100\" stroke-width=\"4\"/><path d=\"M17 15H83V61C83 86 63 99 50 105C37 99 17 86 17 61Z\" fill=\"none\" stroke=\"#FFD100\" stroke-width=\"1.5\" opacity=\".6\"/><path d=\"M50 20C58 36 70 42 66 58C64 68 56 72 50 72C42 72 34 66 36 54C38 46 44 44 46 36C48 30 48 26 50 20Z\" fill=\"#FFD100\"/><rect x=\"24\" y=\"82\" width=\"52\" height=\"18\" rx=\"3\" fill=\"#FFD100\"/><text x=\"50\" y=\"95.5\" text-anchor=\"middle\" font-family=\"Barlow Condensed,Arial Narrow,sans-serif\" font-weight=\"700\" font-size=\"14\" fill=\"#B31B1B\">MAG</text></svg>"
+    },
+    {
+      "code": "MER",
+      "type": "current",
+      "name": "Meralco Bolts",
+      "nickname": "Bolts",
+      "primary_color": "#F26522",
+      "secondary_color": "#111111",
+      "logo_symbol": "bolt",
+      "home_venue": "ynP",
+      "coach": "Luigi Trillo",
+      "import": {
+        "current": "Jordon Varnado",
+        "previous": []
+      },
+      "players": [
+        {
+          "name": "Chris Newsome",
+          "position": "G/F"
+        },
+        {
+          "name": "Chris Banchero",
+          "position": "G"
+        },
+        {
+          "name": "Cliff Hodge",
+          "position": "F"
+        },
+        {
+          "name": "CJ Cansino",
+          "position": "G/F"
+        },
+        {
+          "name": "Aaron Black",
+          "position": "G"
+        },
+        {
+          "name": "Bong Quinto",
+          "position": "F"
+        },
+        {
+          "name": "Raymond Almazan",
+          "position": "C"
+        },
+        {
+          "name": "Jason Brickman",
+          "position": "G"
+        }
+      ],
+      "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 120\"><path d=\"M10 8H90V62C90 92 65 108 50 114C35 108 10 92 10 62Z\" fill=\"#F26522\" stroke=\"#111111\" stroke-width=\"4\"/><path d=\"M17 15H83V61C83 86 63 99 50 105C37 99 17 86 17 61Z\" fill=\"none\" stroke=\"#111111\" stroke-width=\"1.5\" opacity=\".6\"/><path d=\"M56 20L34 54H48L42 74L68 38H54Z\" fill=\"#111111\"/><rect x=\"24\" y=\"82\" width=\"52\" height=\"18\" rx=\"3\" fill=\"#111111\"/><text x=\"50\" y=\"95.5\" text-anchor=\"middle\" font-family=\"Barlow Condensed,Arial Narrow,sans-serif\" font-weight=\"700\" font-size=\"14\" fill=\"#F26522\">MER</text></svg>"
+    },
+    {
+      "code": "ROS",
+      "type": "current",
+      "name": "Rain or Shine Elasto Painters",
+      "nickname": "Elasto Painters",
+      "primary_color": "#1456C8",
+      "secondary_color": "#FFFFFF",
+      "logo_symbol": "drop",
+      "home_venue": "nas",
+      "coach": "Yeng Guiao",
+      "import": {
+        "current": "Aaron Fuller",
+        "previous": []
+      },
+      "players": [
+        {
+          "name": "Gabe Norwood",
+          "position": "G/F"
+        },
+        {
+          "name": "Beau Belga",
+          "position": "C"
+        },
+        {
+          "name": "Andrei Caracut",
+          "position": "G"
+        },
+        {
+          "name": "Santi Santillan",
+          "position": "F"
+        },
+        {
+          "name": "Jhonard Clarito",
+          "position": "F"
+        },
+        {
+          "name": "Adrian Nocum",
+          "position": "G"
+        },
+        {
+          "name": "Anton Asistio",
+          "position": "G"
+        },
+        {
+          "name": "Caelan Tiongson",
+          "position": "G/F"
+        }
+      ],
+      "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 120\"><path d=\"M10 8H90V62C90 92 65 108 50 114C35 108 10 92 10 62Z\" fill=\"#1456C8\" stroke=\"#FFFFFF\" stroke-width=\"4\"/><path d=\"M17 15H83V61C83 86 63 99 50 105C37 99 17 86 17 61Z\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.5\" opacity=\".6\"/><path d=\"M50 20C60 36 70 44 70 56C70 66 61 72 50 72C39 72 30 66 30 56C30 44 40 36 50 20Z\" fill=\"#FFFFFF\"/><rect x=\"24\" y=\"82\" width=\"52\" height=\"18\" rx=\"3\" fill=\"#FFFFFF\"/><text x=\"50\" y=\"95.5\" text-anchor=\"middle\" font-family=\"Barlow Condensed,Arial Narrow,sans-serif\" font-weight=\"700\" font-size=\"14\" fill=\"#1456C8\">ROS</text></svg>"
+    },
+    {
+      "code": "NLX",
+      "type": "current",
+      "name": "NLEX Road Warriors",
+      "nickname": "Road Warriors",
+      "primary_color": "#0B2A6B",
+      "secondary_color": "#F28C00",
+      "logo_symbol": "road",
+      "home_venue": "par",
+      "coach": "Jimmy Alapag",
+      "import": {
+        "current": "Deonte Burton",
+        "previous": [
+          "DeQuan Jones (injured)"
+        ]
+      },
+      "players": [
+        {
+          "name": "Robert Bolick",
+          "position": "G"
+        },
+        {
+          "name": "Schonny Winston",
+          "position": "G"
+        },
+        {
+          "name": "Tony Semerad",
+          "position": "F"
+        },
+        {
+          "name": "Enoch Valdez",
+          "position": "F"
+        },
+        {
+          "name": "JB Bahio",
+          "position": "G/F"
+        },
+        {
+          "name": "Kevin Alas",
+          "position": "G"
+        },
+        {
+          "name": "Evan Nelle",
+          "position": "G"
+        },
+        {
+          "name": "Sidney Onwubere",
+          "position": "F"
+        },
+        {
+          "name": "Arvin Gamboa",
+          "position": "F"
+        }
+      ],
+      "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 120\"><path d=\"M10 8H90V62C90 92 65 108 50 114C35 108 10 92 10 62Z\" fill=\"#0B2A6B\" stroke=\"#F28C00\" stroke-width=\"4\"/><path d=\"M17 15H83V61C83 86 63 99 50 105C37 99 17 86 17 61Z\" fill=\"none\" stroke=\"#F28C00\" stroke-width=\"1.5\" opacity=\".6\"/><path d=\"M40 72L46 24H54L60 72Z\" fill=\"#F28C00\"/><path d=\"M50 30V38M50 45V53M50 60V67\" stroke=\"#0B2A6B\" stroke-width=\"3\"/><rect x=\"24\" y=\"82\" width=\"52\" height=\"18\" rx=\"3\" fill=\"#F28C00\"/><text x=\"50\" y=\"95.5\" text-anchor=\"middle\" font-family=\"Barlow Condensed,Arial Narrow,sans-serif\" font-weight=\"700\" font-size=\"14\" fill=\"#0B2A6B\">NLX</text></svg>"
+    },
+    {
+      "code": "CON",
+      "type": "current",
+      "name": "Converge FiberXers",
+      "nickname": "FiberXers",
+      "primary_color": "#00877F",
+      "secondary_color": "#FFFFFF",
+      "logo_symbol": "hex",
+      "home_venue": "das",
+      "coach": "Dennis Pineda",
+      "import": {
+        "current": "Jalen Hudson",
+        "previous": []
+      },
+      "players": [
+        {
+          "name": "Juan Gómez de Liaño",
+          "position": "G"
+        },
+        {
+          "name": "Justine Baltazar",
+          "position": "C"
+        },
+        {
+          "name": "Justin Arana",
+          "position": "F/C"
+        },
+        {
+          "name": "Alec Stockton",
+          "position": "G"
+        },
+        {
+          "name": "Mikey Williams",
+          "position": "G"
+        }
+      ],
+      "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 120\"><path d=\"M10 8H90V62C90 92 65 108 50 114C35 108 10 92 10 62Z\" fill=\"#00877F\" stroke=\"#FFFFFF\" stroke-width=\"4\"/><path d=\"M17 15H83V61C83 86 63 99 50 105C37 99 17 86 17 61Z\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.5\" opacity=\".6\"/><path d=\"M50 22L72 34V58L50 70L28 58V34Z\" fill=\"#FFFFFF\"/><circle cx=\"50\" cy=\"46\" r=\"8\" fill=\"#00877F\"/><rect x=\"24\" y=\"82\" width=\"52\" height=\"18\" rx=\"3\" fill=\"#FFFFFF\"/><text x=\"50\" y=\"95.5\" text-anchor=\"middle\" font-family=\"Barlow Condensed,Arial Narrow,sans-serif\" font-weight=\"700\" font-size=\"14\" fill=\"#00877F\">CON</text></svg>"
+    },
+    {
+      "code": "PHX",
+      "type": "current",
+      "name": "Phoenix Fuel Masters",
+      "nickname": "Fuel Masters",
+      "primary_color": "#E8590C",
+      "secondary_color": "#111111",
+      "logo_symbol": "flame",
+      "home_venue": "bat",
+      "coach": "Jamike Jarin",
+      "import": {
+        "current": "Marcellus St. Claire Earlington",
+        "previous": [
+          "BJ Johnson"
+        ]
+      },
+      "players": [
+        {
+          "name": "Jason Perkins",
+          "position": "F"
+        },
+        {
+          "name": "Tyler Tio",
+          "position": "G"
+        },
+        {
+          "name": "RJ Jazul",
+          "position": "G"
+        },
+        {
+          "name": "Javee Mocon",
+          "position": "F"
+        },
+        {
+          "name": "Ken Tuffin",
+          "position": "F"
+        },
+        {
+          "name": "Jjay Alejandro",
+          "position": "G"
+        }
+      ],
+      "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 120\"><path d=\"M10 8H90V62C90 92 65 108 50 114C35 108 10 92 10 62Z\" fill=\"#E8590C\" stroke=\"#111111\" stroke-width=\"4\"/><path d=\"M17 15H83V61C83 86 63 99 50 105C37 99 17 86 17 61Z\" fill=\"none\" stroke=\"#111111\" stroke-width=\"1.5\" opacity=\".6\"/><path d=\"M50 20C58 36 70 42 66 58C64 68 56 72 50 72C42 72 34 66 36 54C38 46 44 44 46 36C48 30 48 26 50 20Z\" fill=\"#111111\"/><rect x=\"24\" y=\"82\" width=\"52\" height=\"18\" rx=\"3\" fill=\"#111111\"/><text x=\"50\" y=\"95.5\" text-anchor=\"middle\" font-family=\"Barlow Condensed,Arial Narrow,sans-serif\" font-weight=\"700\" font-size=\"14\" fill=\"#E8590C\">PHX</text></svg>"
+    },
+    {
+      "code": "TER",
+      "type": "current",
+      "name": "Terrafirma Dyip",
+      "nickname": "Dyip",
+      "primary_color": "#1E3A8A",
+      "secondary_color": "#FDE047",
+      "logo_symbol": "wheel",
+      "home_venue": "cal",
+      "coach": "Ronald Tubid",
+      "import": {
+        "current": "Justin Strings",
+        "previous": []
+      },
+      "players": [
+        {
+          "name": "Geo Chiu",
+          "position": "C"
+        },
+        {
+          "name": "Mubashar Ali",
+          "position": "C"
+        },
+        {
+          "name": "Maverick Ahanmisi",
+          "position": "G"
+        },
+        {
+          "name": "Brent Paraiso",
+          "position": "G"
+        },
+        {
+          "name": "Ben Adamos",
+          "position": "F"
+        }
+      ],
+      "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 120\"><path d=\"M10 8H90V62C90 92 65 108 50 114C35 108 10 92 10 62Z\" fill=\"#1E3A8A\" stroke=\"#FDE047\" stroke-width=\"4\"/><path d=\"M17 15H83V61C83 86 63 99 50 105C37 99 17 86 17 61Z\" fill=\"none\" stroke=\"#FDE047\" stroke-width=\"1.5\" opacity=\".6\"/><circle cx=\"50\" cy=\"46\" r=\"22\" stroke=\"#FDE047\" stroke-width=\"6\" fill=\"none\"/><circle cx=\"50\" cy=\"46\" r=\"5\" fill=\"#FDE047\"/><path d=\"M50 26V66M30 46H70M36 32L64 60M64 32L36 60\" stroke=\"#FDE047\" stroke-width=\"2.5\"/><rect x=\"24\" y=\"82\" width=\"52\" height=\"18\" rx=\"3\" fill=\"#FDE047\"/><text x=\"50\" y=\"95.5\" text-anchor=\"middle\" font-family=\"Barlow Condensed,Arial Narrow,sans-serif\" font-weight=\"700\" font-size=\"14\" fill=\"#1E3A8A\">TER</text></svg>"
+    },
+    {
+      "code": "BWB",
+      "type": "current",
+      "name": "Blackwater Bossing",
+      "nickname": "Bossing",
+      "primary_color": "#1F2937",
+      "secondary_color": "#60A5FA",
+      "logo_symbol": "ball",
+      "home_venue": "luc",
+      "coach": "Patrick Aquino (interim)",
+      "import": {
+        "current": "Kentrell Barkley",
+        "previous": []
+      },
+      "players": [
+        {
+          "name": "Christian David",
+          "position": "F"
+        },
+        {
+          "name": "Dalph Panopio",
+          "position": "G"
+        },
+        {
+          "name": "Bradwyn Guinto",
+          "position": "F"
+        },
+        {
+          "name": "BJ Andrade",
+          "position": "G"
+        },
+        {
+          "name": "CJ Austria",
+          "position": "G"
+        },
+        {
+          "name": "Jack Cruz-Dumont",
+          "position": "G/F"
+        },
+        {
+          "name": "Kib Montalbo",
+          "position": "G"
+        },
+        {
+          "name": "James Sena",
+          "position": "F"
+        }
+      ],
+      "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 120\"><path d=\"M10 8H90V62C90 92 65 108 50 114C35 108 10 92 10 62Z\" fill=\"#1F2937\" stroke=\"#60A5FA\" stroke-width=\"4\"/><path d=\"M17 15H83V61C83 86 63 99 50 105C37 99 17 86 17 61Z\" fill=\"none\" stroke=\"#60A5FA\" stroke-width=\"1.5\" opacity=\".6\"/><circle cx=\"50\" cy=\"46\" r=\"22\" stroke=\"#60A5FA\" stroke-width=\"4\" fill=\"none\"/><path d=\"M28 46H72M50 24V68M34 30Q44 46 34 62M66 30Q56 46 66 62\" stroke=\"#60A5FA\" stroke-width=\"3\" fill=\"none\"/><rect x=\"24\" y=\"82\" width=\"52\" height=\"18\" rx=\"3\" fill=\"#60A5FA\"/><text x=\"50\" y=\"95.5\" text-anchor=\"middle\" font-family=\"Barlow Condensed,Arial Narrow,sans-serif\" font-weight=\"700\" font-size=\"14\" fill=\"#1F2937\">BWB</text></svg>"
+    },
+    {
+      "code": "MAC",
+      "type": "guest",
+      "name": "Macau Giant Pandas",
+      "nickname": "Giant Pandas",
+      "primary_color": "#047857",
+      "secondary_color": "#FFFFFF",
+      "logo_symbol": "panda",
+      "home_venue": "tap",
+      "coach": "Marcus Elliott",
+      "import": {
+        "current": "Oscar Lopez",
+        "previous": [
+          "De’Vondre Perry"
+        ]
+      },
+      "players": [
+        {
+          "name": "Kobey Lam",
+          "position": null
+        },
+        {
+          "name": "Jenning Leung",
+          "position": null
+        },
+        {
+          "name": "Damian Chongqui",
+          "position": "G"
+        },
+        {
+          "name": "Phoenix Shackelford",
+          "position": null
+        },
+        {
+          "name": "Ramon Cao",
+          "position": null
+        },
+        {
+          "name": "Jeffrey Ma",
+          "position": null
+        },
+        {
+          "name": "Chao Xing Zhao",
+          "position": null
+        },
+        {
+          "name": "Sun Meng",
+          "position": null
+        },
+        {
+          "name": "Lu Zi Jie",
+          "position": null
+        },
+        {
+          "name": "Zhu Zhao Jing",
+          "position": null
+        }
+      ],
+      "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 120\"><path d=\"M10 8H90V62C90 92 65 108 50 114C35 108 10 92 10 62Z\" fill=\"#047857\" stroke=\"#FFFFFF\" stroke-width=\"4\"/><path d=\"M17 15H83V61C83 86 63 99 50 105C37 99 17 86 17 61Z\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.5\" opacity=\".6\"/><circle cx=\"34\" cy=\"30\" r=\"8\" fill=\"#047857\" stroke=\"#FFFFFF\" stroke-width=\"3\"/><circle cx=\"66\" cy=\"30\" r=\"8\" fill=\"#047857\" stroke=\"#FFFFFF\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"48\" r=\"21\" fill=\"#FFFFFF\"/><ellipse cx=\"41\" cy=\"45\" rx=\"5\" ry=\"7\" fill=\"#047857\" transform=\"rotate(20 41 45)\"/><ellipse cx=\"59\" cy=\"45\" rx=\"5\" ry=\"7\" fill=\"#047857\" transform=\"rotate(-20 59 45)\"/><ellipse cx=\"50\" cy=\"57\" rx=\"4\" ry=\"3\" fill=\"#047857\"/><rect x=\"24\" y=\"82\" width=\"52\" height=\"18\" rx=\"3\" fill=\"#FFFFFF\"/><text x=\"50\" y=\"95.5\" text-anchor=\"middle\" font-family=\"Barlow Condensed,Arial Narrow,sans-serif\" font-weight=\"700\" font-size=\"14\" fill=\"#047857\">MAC</text></svg>"
+    }
+  ]
+}
